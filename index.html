@@ -11,9 +11,146 @@
 <body>
     <h1>JavaScript DOM Manipulation</h1>
     <br><br>
+    <!-- Question No:1 -->
     <p id="message">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, cupiditate incidunt excepturi ut
         animi quisquam veniam earum, assumenda minus non architecto rem accusantium ea exercitationem reiciendis numquam
         nobis. Culpa, ab. </p>
+    <br>
+
+    <!-- Question : 2     -->
+    <input type="text" id="nameInput" placeholder="Enter your name....">
+    <br>
+    <button onclick="showme()">Display it</button>
+    <div id="result"></div>
+
+    <!-- Question : 3 -->
+    <section id="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas assumenda odit dignissimos illum recusandae ut
+        atque facere eius quos cupiditate.
+    </section>
+    <button onclick="changebg()">
+        Change the color
+    </button>
+    <br>
+    <!-- Question: 4  -->
+    <h1 id="mainTitle">Largest heading in HTML</h1>
+    <button onclick="changeheadingcolor ()">Change the color</button>
+    <br>
+
+    <!-- Question:5  -->
+    <input type="number" name="" id="num1" placeholder="Enter number">
+    <br>
+    <button onclick="shownumber ()">Show me</button>
+    <br>
+    <p id="output">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, eos?</p>
+    <br>
+    <!-- Question: 6  -->
+    <button class="submit-btn">Submit</button>
+    <br>
+
+    <!-- Question : 7 -->
+    <input type="number" id="first" placeholder="Enter your first number">
+    <br><br>
+    <input type="number" id="second" placeholder="Enter your second number">
+    <br>
+    <button onclick=" totalnumber ()">Add them</button>
+    <br>
+    <p>Total Number: <span id="sum"></span></p>
+
+    <br>
+
+    <!-- Question: 8 -->
+    <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi, aspernatur eum et distinctio
+        nemo omnis dolor adipisci quaerat doloribus nulla!</p>
+    <button onclick="updatetext()">Change the text</button>
+
+    <br>
+    <!-- Question :9 -->
+    <div id="box">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rerum deserunt ducimus voluptas ipsum
+        commodi veritatis dolor quia ratione ab odio?</div>
+    <button onclick="widthcolor()">change width and background color</button>
+    <br>
+
+    <!-- Question: 10 -->
+    <input type="email" id="email" placeholder="Enter your email">
+    <br>
+    <button onclick="emailshow()">Print it</button>
+
+    <!-- Question:11  -->
+    <p id="fontupdate">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum libero voluptate atque nisi repellat
+        fugit iusto quasi sint, nulla quibusdam.</p>
+    <br>
+    <!-- Question: 12  -->
+    <input type="text" id="fullname" placeholder="Enter your full name...">
+    <br>
+    <button onclick="greetingshow()">Say Hello</button>
+    <div id="greeting"></div>
+    <br>
+
+    <!-- Question:13  -->
+    <img src="./assets/image-40.jpg" alt="Image" id="profilePic">
+    <br>
+
+    <!-- Question: 14 -->
+    <p class="highlight">Lorem ipsum dolor sit amet.</p>
+    <p class="highlight">Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui, nihil.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi excepturi eveniet sed illum unde mollitia ullam
+        enim ipsa vitae accusamus!</p>
+    <p class="highlight">Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur earum perferendis pariatur, sint deserunt nobis
+        facilis nisi cum culpa ducimus?</p>
+    <p class="highlight">Lorem ipsum dolor sit amet.</p>
+    <br>
+
+    <!-- Question: 15 -->
+    <input type="checkbox" id="agree">
+    Are you agree or not?
+    <br>
+    <button onclick=" checkAgreement()">check status</button>
+    <p id="result">Lorem ipsum dolor sit amet.</p>
+    <br>
+
+    <!-- Question: 16 -->
+    <select name="city" id="options">
+        <option value="Karachi">Karachi</option>
+        <option value="Multan">Multan</option>
+        <option value="Lahore">Lahore</option>
+        <option value="Quetta">Quetta</option>
+        <option value="Peshawar">Peshawar</option>
+    </select>
+    <br>
+    <button onclick="selectdropdown()">Selected option</button>
+    <p>Selected option:<span id="selectedValue"></span></p>
+    <br>
+
+    <!-- Question:17  -->
+    <p id="datetime">Lorem ipsum dolor sit amet.</p>
+    <button onclick="showdt()">Show time and date</button>
+
+    <!-- Question:18  -->
+    <p id="togglePara">
+        Lorem ipsum dolor sit amet.
+    </p>
+    <button onclick="hidepara()">Hide para</button>
+    <br>
+
+    <!-- Question:19 -->
+    <!-- <input type="number" id="age" placeholder="Enter your age">
+    <br>
+    <button onclick="Eligibilitycriteria()">Check</button>
+    <p>You are : <span id="result"></span></p> -->
+    <input type="number" id="age" placeholder="Enter your age">
+    <button onclick="checkEligibility()">Check</button>
+
+    <p>Result: <span id="result"></span></p>
+    <br>
+    <!-- Question:20  -->
+    <input type="text" id="searchBox" placeholder="Enter something.....">
+    <br>
+    <button onclick="clicked()">Click me</button>
+
+
     <script src="./app.js"></script>
 </body>
 
